@@ -19,3 +19,6 @@ GrowControlerProjekt ist ein modulares und erweiterbares System zur automatisier
 * **Skalierbarkeit:** Das System ist so konzipiert, dass es sowohl für kleine Indoor-Setups als auch für größere, professionelle Anlagen geeignet ist.
 
 GrowControlerProjekt bietet eine umfassende Lösung für die automatisierte Steuerung und Überwachung von Grow-Umgebungen, die auf Präzision, Flexibilität und Erweiterbarkeit ausgelegt ist.
+
+
+[Zurück](https://github.com/James-Salzer/GrowControlerProjekt/wiki)
